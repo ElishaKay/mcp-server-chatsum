@@ -24,6 +24,10 @@ This MCP Server is used to summarize your chat messages.
 
 ### Prompts
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/chatmcp-mcp-server-chatsum).
+
 ## Development
 
 1. Set up environment variables:
